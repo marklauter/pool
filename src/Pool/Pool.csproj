@@ -7,8 +7,8 @@
 		<Authors>Mark Lauter</Authors>
 		<Description>A thread-safe, async object pool for expensive-to-create, reusable instances such as SMTP and database connections, network clients, and sockets. Hands items out under a lease and reclaims them on release, caps total instances with MaxSize (which doubles as a concurrency throttle), lazily evicts idle items, and runs an async readiness and preparation check before reuse. Includes dependency injection extensions, named pools, and System.Diagnostics.Metrics instrumentation. Targets .NET 10.</Description>
 		<Copyright>Copyright (c) 2024 Mark Lauter</Copyright>
-		<PackageProjectUrl>https://github.com/marklauter/pool</PackageProjectUrl>
-		<RepositoryUrl>https://github.com/marklauter/pool</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/msl-armory/pool</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/msl-armory/pool</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<PackageTags>object-pool;objectpool;pool;leasing;connection-pool;resource-pool;concurrency;throttle;thread-safe;async;dependency-injection;metrics;diagnostics;dotnet</PackageTags>
 		<NeutralLanguage>en-US</NeutralLanguage>
