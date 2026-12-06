@@ -1,9 +1,9 @@
-[![.NET Tests](https://github.com/marklauter/pool/actions/workflows/dotnet.tests.yml/badge.svg)](https://github.com/marklauter/pool/actions/workflows/dotnet.tests.yml)
-[![.NET Publish](https://github.com/marklauter/pool/actions/workflows/dotnet.publish.yml/badge.svg?event=release)](https://github.com/marklauter/pool/actions/workflows/dotnet.publish.yml)
+[![.NET Tests](https://github.com/msl-armory/pool/actions/workflows/dotnet.tests.yml/badge.svg)](https://github.com/msl-armory/pool/actions/workflows/dotnet.tests.yml)
+[![.NET Publish](https://github.com/msl-armory/pool/actions/workflows/dotnet.publish.yml/badge.svg?event=release)](https://github.com/msl-armory/pool/actions/workflows/dotnet.publish.yml)
 [![NuGet](https://img.shields.io/nuget/v/MSL.Pool?logo=nuget)](https://www.nuget.org/packages/MSL.Pool/)
 [![.NET](https://img.shields.io/badge/.NET-10.0-blue)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0/)
 
-![MSL Armory](https://raw.githubusercontent.com/marklauter/pool/main/images/msl.armory.small.png "MSL Armory")
+![MSL Armory](https://raw.githubusercontent.com/msl-armory/pool/main/images/msl.armory.small.png "MSL Armory")
 
 # Pool
 
